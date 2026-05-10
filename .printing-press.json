@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-05-10T14:52:01.508681Z",
+  "printing_press_version": "4.2.2",
+  "api_name": "mews",
+  "display_name": "Connector",
+  "cli_name": "mews-pp-cli",
+  "owner": "user",
+  "spec_url": "https://api.mews.com/Swagger/connector/swagger.yaml",
+  "spec_path": "spec.yaml",
+  "mcp_binary": "mews-pp-mcp",
+  "mcp_tool_count": 198,
+  "mcp_public_tool_count": 198,
+  "mcp_ready": "full",
+  "api_version": "v1",
+  "auth_type": "body_dual_token",
+  "auth_env_vars": [
+    "MEWS_CLIENT_TOKEN",
+    "MEWS_ACCESS_TOKEN",
+    "MEWS_CLIENT"
+  ]
+}

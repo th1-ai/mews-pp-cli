@@ -1,0 +1,28 @@
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Build outputs
+/build/
+/bin/
+
+# Local config (may contain credentials)
+config.toml
+*.toml.local
+
+# SQLite caches
+*.db
+*.db-journal
+*.sqlite
+*.sqlite-journal
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
